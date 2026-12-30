@@ -1,0 +1,11 @@
+# Puente de svc: un módulo de kernel que carga la app y otro de usuario que le lleva las órdenes.
+add_executable(puente puente.c entrada.S)
+set_target_properties(puente PROPERTIES COMPILE_OPTIONS "-Os;-Wall;-Wextra;-ffreestanding" LINK_FLAGS "-Wl,-q -nostdlib")
+target_link_libraries(puente taihenModuleUtils_stub SceSysclibForDriver_stub SceSysmemForDriver_stub SceThreadmgrForDriver_stub SceProcEventForDriver_stub gcc)
+vita_create_self(puente.skprx puente CONFIG puente.yml UNSAFE)
+vita_create_stubs(puente_stubs puente ${CMAKE_CURRENT_SOURCE_DIR}/puente.yml KERNEL)
+add_executable(orden orden.c)
+add_dependencies(orden puente_stubs)
+set_target_properties(orden PROPERTIES LINK_FLAGS "-Wl,-q -nostdlib")
+target_link_libraries(orden ${CMAKE_CURRENT_BINARY_DIR}/libcrunchvita_puente_stub.a)
+vita_create_self(orden.suprx orden CONFIG orden.yml UNSAFE)

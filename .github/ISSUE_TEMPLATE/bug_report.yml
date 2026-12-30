@@ -1,0 +1,26 @@
+name: Bug report
+description: Something doesn't work as expected. / Algo no funciona.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened. English, español or português.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Console, firmware and CrunchVita version
+      placeholder: PS Vita 2000, 3.60 Ensō, CrunchVita 0.9.0
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Copy `ux0:data/crunchvita/log.txt` before opening the app again. It has no titles, searches, codes or
+        account data, but read it before pasting. **Never paste** `sesion.json`: it is your session.
+      render: text

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lo que sigue a "psla:" llega a la app: ver App::accesos. Al cambiar algo, subir content-rev e instalar el paquete entero. -->
+<livearea style="a3" format-ver="01.03" content-rev="6">
+  <livearea-background>
+    <image>bg0.png</image>
+  </livearea-background>
+  <gate>
+    <startup-image>startup.png</startup-image>
+  </gate>
+  <frame id="frame3" multi="o" autoflip="0">
+    <liveitem>
+      <lang>es</lang>
+      <image>seguir_es.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt</lang>
+      <image>seguir_pt.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt-br</lang>
+      <image>seguir_pt.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+    <liveitem default="on">
+      <image>seguir_en.png</image>
+      <target>psla:-seguir</target>
+    </liveitem>
+  </frame>
+  <frame id="frame4" multi="o" autoflip="0">
+    <liveitem>
+      <lang>es</lang>
+      <image>lista_es.png</image>
+      <target>psla:-lista</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt</lang>
+      <image>lista_pt.png</image>
+      <target>psla:-lista</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt-br</lang>
+      <image>lista_pt.png</image>
+      <target>psla:-lista</target>
+    </liveitem>
+    <liveitem default="on">
+      <image>lista_en.png</image>
+      <target>psla:-lista</target>
+    </liveitem>
+  </frame>
+  <frame id="frame5" multi="o" autoflip="0">
+    <liveitem>
+      <lang>es</lang>
+      <image>buscar_es.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt</lang>
+      <image>buscar_pt.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+    <liveitem>
+      <lang>pt-br</lang>
+      <image>buscar_pt.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+    <liveitem default="on">
+      <image>buscar_en.png</image>
+      <target>psla:-buscar</target>
+    </liveitem>
+  </frame>
+</livearea>

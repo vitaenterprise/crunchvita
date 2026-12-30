@@ -1,0 +1,31 @@
+CrunchVita is an unofficial homebrew app. It is not affiliated with, endorsed by or sponsored by Crunchyroll, Sony or Google.
+Crunchyroll, PlayStation, PS Vita, Widevine and ChromeOS are trademarks of their owners.
+
+CrunchVita is under the MIT license (LICENSE). Complete source code: https://github.com/vitaenterprise/crunchvita
+
+Third-party work included in the source:
+- motor/src/: based on VivoTube 1.3.4 (https://github.com/hamburger101/VivoTube, commit 760616c), MIT, with changes by YouVita
+  (https://github.com/vitaenterprise/youvita) and CrunchVita. See motor/LICENSE.
+- src/ver/reproductor.*, src/ui/teclado.cpp and src/api/errores.*: adapted from YouVita and VivoTube, MIT.
+- cdm/elf.cpp and cdm/zona_vita.cpp follow the memory layout of so_util, Copyright (c) 2021 Andy Nguyen, MIT
+  (https://github.com/TheOfficialFloW/gtasa_vita). Its license is the text of LICENSE, with that copyright.
+- cdm/api/: public interface of the CDM, (c) The Chromium Authors, BSD 3-clause. See cdm/api/LICENSE.
+- motor/third_party/qrcodegen/: QR Code generator library, (c) Project Nayuki, MIT. The license is in each file.
+- motor/third_party/rapidjson/: RapidJSON, MIT. See its LICENSE.txt.
+- assets/letras/: Archivo, Copyright 2020 The Archivo Project Authors, SIL Open Font License 1.1, subset with tools/letras.py. See OFL.txt.
+- motor/assets/cacert.pem: Mozilla CA certificate bundle, MPL 2.0.
+
+Libraries linked from VitaSDK. Their licenses are in assets/licencias/, also inside the VPK:
+- curl, HarfBuzz, FreeType, libpng, libjpeg-turbo, zlib, bzip2, Zstandard, vita2d: linked-libraries.txt.
+- Mbed TLS: Apache-2.0.txt.
+- GNU FriBidi and pthread-embedded: GNU LGPL 2.1 (LGPL-2.1.txt). The complete source and build steps of CrunchVita are public, so the app
+  can be relinked against modified versions of both.
+Portions of this software are copyright (c) The FreeType Project (www.freetype.org). All rights reserved.
+This software is based in part on the work of the Independent JPEG Group.
+
+Not included and not distributed:
+- libwidevinecdm.so: Google software. Each user gets it from Google's servers, and it is used unmodified.
+- kubridge.skprx: https://github.com/bythos14/kubridge, installed by the user.
+
+Thanks (no code included): Breezyslasher, for Widevine on the PS Vita in VitaSurf and in Kodi for Vita; SilverCrow2323, for the port of Kodi;
+crunchy-labs and Crunchyroll-Plus, for documenting the API; Princess-of-Sleeping and the HENkaku wiki, for kernel documentation.

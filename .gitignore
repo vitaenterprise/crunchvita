@@ -1,0 +1,19 @@
+build/
+build-*/
+*.vpk
+*.log
+*.psp2dmp
+.env*
+secrets*
+__pycache__/
+.DS_Store
+.vscode/
+.idea/
+# Never in the repository: sessions, the module and its data
+sesion*.json
+*token*.json
+libwidevinecdm*
+cdm-local/
+*.mp4
+*.m4s
+*.mpd
